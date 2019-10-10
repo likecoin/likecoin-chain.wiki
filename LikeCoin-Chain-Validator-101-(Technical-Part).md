@@ -454,9 +454,9 @@ CLI: `likecli tx staking unbond [VALIDATOR_ADDRESS] [COINS]`
 
 ### Transaction: Withdraw Rewards
 
-Get the accumulated rewards from a delegation.
+Get the accumulated rewards from a delegation. Can add the `--commission` flag to also withdraw validator's commission.
 
-CLI: `likecli tx distribution withdraw-rewards [VALIDATOR_ADDRESS]`
+CLI: `likecli tx distribution withdraw-rewards [VALIDATOR_ADDRESS] [--commission]`
 
 ### Transaction: Withdraw All Rewards
 
