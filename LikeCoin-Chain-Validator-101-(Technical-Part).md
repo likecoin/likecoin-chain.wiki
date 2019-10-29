@@ -279,7 +279,12 @@ This key is similar to a normal user's private key, except it has more permissio
 
 When the operator key is initialized by `likecli keys add`, it is stored and encrypted inside the database in `.likecli`. The initialization process will show mnemonic words for backup the key.
 
-One can keep this key using hardware wallets like Ledger.
+One can keep this key using hardware wallets like Ledger:
+
+1. Install the Ledger Cosmos application on your Ledger hardware following the instructions from [here](https://github.com/cosmos/ledger-cosmos).
+2. Compile the `liked` and `likecli` applications with `ledger` tag. The applications require Go 1.13+ to compile. One can compile the applications by `go build -o likecli --tags 'ledger' cmd/likecli/main.go` (change the paths for `liked`).
+3. When initializing the operator key, connect your Ledger and open the Cosmos application, and add the `--ledger` option in command line arguments: `likecli keys add my_key_name --ledger`.
+4. When signing transactions using the key, connect your Ledger and open the Cosmos application.
 
 # Transactions
 
