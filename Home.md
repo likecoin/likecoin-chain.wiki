@@ -4,3 +4,4 @@ For validators, please view the 2 pages below for concepts about LikeCoin Chain:
 
 For non-validators who want to operate a LikeCoin chain node:
  - [Setup LikeCoin chain mainnet node](https://github.com/likecoin/likecoin-chain/wiki/Setup-LikeCoin-chain-mainnet-node)
+ - [Accessing LikeCoin chain](https://github.com/likecoin/likecoin-chain/wiki/Accessing-LikeCoin-chain)
